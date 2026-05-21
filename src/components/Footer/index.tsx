@@ -1,8 +1,8 @@
-import "./index.css"
+import "./index.css";
 export default function Footer() {
   return (
     <footer className="footer">
-      <h2>Nathaniel Alves</h2>
+      <h2>Nathaniel Alves Ribeiro</h2>
 
       <p>Desenvolvedor fullStack</p>
 
